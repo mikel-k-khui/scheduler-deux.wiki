@@ -60,4 +60,4 @@ There needs to be two separate user experiences: one for the students and one fo
 
 6. As a resource, I need to be able to reschedule a meeting with an explanation and notify the requester due to unforeseen conflicts.
 
-7. As a resource, I should be able to view the calendar without login
+7. As a resource, I should be able to view the calendar without login.
