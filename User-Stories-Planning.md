@@ -18,9 +18,11 @@ User types:
 
 - Student (client)
 - Interviewer (service provider)
+
 *** mc: are these resources and users are requesting a resource? ***
 
 There needs to be two separate user experiences: one for the students and one for the interviewers.
+
 *** agree on 2 views, do we also need an administrator or each resource manages themselves? ***
 
 ## User Stories
