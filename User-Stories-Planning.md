@@ -46,7 +46,7 @@ There need to be two separate user experiences: one for the requesters and one f
 
 ### service provider
 
-1. As a service provider, I want to view a calendar of my booked appointments by either day, week or month so I can have a better view my schedule.
+1. As a service provider, I want to view a calendar of my booked appointments by either day, week or month so I can have a better view of my schedule.
 
 1a. (stretch) As a service provider, I want a view of my calendar on the mobile.
 
@@ -59,3 +59,9 @@ There need to be two separate user experiences: one for the requesters and one f
 5. As a service provider, I want to login to manage my notification (optional), availability and payment settings.
 
 6. As a resource, I need to be able to cancel meetings with an explanation and notify the requester due to unforeseen conflicts.
+
+## Wireframes 
+templates available on [wireframe.cc](https://wireframe.cc/)
+
+## Entity Relationship Diagram
+templates available on [dbdiagrams.io](https://dbdiagram.io/d)
