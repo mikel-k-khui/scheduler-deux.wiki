@@ -18,8 +18,10 @@ User types:
 
 - Student (client)
 - Interviewer (service provider)
+*** mc: are these resources and users are requesting a resource? ***
 
 There needs to be two separate user experiences: one for the students and one for the interviewers.
+*** agree on 2 views, do we also need an administrator or each resource manages themselves? ***
 
 ## User Stories
 
@@ -39,6 +41,8 @@ There needs to be two separate user experiences: one for the students and one fo
 
 7. As a student I want to be able to pay my interviewer for their service.
 
+8. As a requester, i may have to update or cancel my appointments(s) due to unforeseen conflicts.
+
 ### Interviewer
 
 1. As an interviewer I want to view a calendar of my booked appointments by either day, week or month so I can have a better view my schedule.
@@ -50,3 +54,5 @@ There needs to be two separate user experiences: one for the students and one fo
 4. As an interviewer I want to be notified by either email or sms of my upcoming booked interviews so I can be on time.
 
 5. As an interviewer I want to sign up for an account and log in to manage my notification, availability and payment settings.
+
+6. As a resource, I need to be able to reschedule a meeting with explanation and notify the requester.
