@@ -39,11 +39,11 @@ There needs to be two separate user experiences: one for the students and one fo
 
 5. As a student I want to be notified by either email or sms of my upcoming booked interviews so I can be on time.
 
-6. As a student I want sign up for an account and login to see my upcoming booked interviews and manage notifications and payments.
+6. (removed) As a student I want sign up for an account and login to see my upcoming booked interviews and manage notifications and payments.
 
 7. As a student I want to be able to pay my interviewer for their service.
 
-8. As a requester, i may have to update or cancel my appointments(s) due to unforeseen conflicts.
+8. As a requester, i may have to cancel my appointments(s) due to unforeseen conflicts.
 
 ### Interviewer
 
@@ -53,11 +53,8 @@ There needs to be two separate user experiences: one for the students and one fo
 
 3. As a interviewer I want to be able to create and manage my bio so students can learn about me.
 
-4. As an interviewer I want to be notified by either email or sms of my upcoming booked interviews so I can be on time.
-*** should this be notification when they sign in or notification per request as this could overwhelm the resource's inbox ***
+4. (Optional) As an interviewer I want to be notified by either email or sms of my upcoming booked interviews so I can be on time.
 
 5. As an interviewer I want to sign up for an account and log in to manage my notification, availability and payment settings.
 
-6. As a resource, I need to be able to reschedule a meeting with an explanation and notify the requester due to unforeseen conflicts.
-
-7. As a resource, I should be able to view the calendar without login.
+6. As a resource, I need to be able to cancel meeting with an explanation and notify the requester due to unforeseen conflicts.
