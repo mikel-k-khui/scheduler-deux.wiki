@@ -7,28 +7,28 @@ App contextProvider(user)
 |_Header
 | |_Toolbar
 | |_LoginButton
-|   |_FirebaseLogin (user)
+|   |_FirebaseLogin (update: user)
 |
 |_Subheader >> ContextProvider(dateDisplayed, resourceFilter, view)
 | |_SideBar
-| | |_Interviewers (showSideBar)
-| |   |_CloseArrow (showSideBar)
-| |   |_Filters (resourceFilter, showsSideBar)
+| | |_Interviewers onChange(use: showSideBar)
+| |   |_CloseArrow (update: showSideBar)
+| |   |_Filters (update: resourceFilter, showsSideBar)
 | |
-| |_Date onChange(dateDisplayed)
-| |_YesterdayArrow (dateDisplayed)
-|   |_SimpleDialog (dateDisplayed, showDrawer)
-| |_TomorrowArrow (dateDisplayed)
-| |_ViewToggle (view)
+| |_Date onChange(use: dateDisplayed)
+| |_YesterdayArrow (update: dateDisplayed)
+|   |_SimpleDialog (update: dateDisplayed, showDrawer)
+| |_TomorrowArrow (update: dateDisplayed)
+| |_ViewToggle (update: view)
 |
 |_Layout/Container >> onChange(dateDisplayed, resourceFilter, view) + useContext(dateDisplayed, resourceFilter, view)
-| |_ErrorMessage (error)
-| | |_ClearButton (error)
+| |_ErrorMessage (use: error)
+| | |_ClearButton (update: error)
 | |
 | |_Daily (showModal, slotAvailable, user) >> onChange(slotAvailable)
-|   |_CloseButton (showModal)
-|   |_SubmitButton (slotAvailable, error)
-|   |_CancelButton (slotAvailable, user)
+|   |_CloseButton (update: showModal)
+|   |_SubmitButton (update: slotAvailable, error)
+|   |_CancelButton (updatE: slotAvailable, use: user)
 |
 |_Optiona + userContext(user)
 ```
