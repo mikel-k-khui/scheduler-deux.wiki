@@ -21,7 +21,7 @@ App contextProvider(user)
 | |_TomorrowArrow (update: dateDisplayed)
 | |_ViewToggle (update: view)
 |
-|_Layout/Container >> onChange(dateDisplayed, resourceFilter, view) + useContext(dateDisplayed, resourceFilter, view)
+|_Layout/Container >> onChange + useContext(dateDisplayed, resourceFilter, view)
 | |_ErrorMessage (use: error)
 | | |_ClearButton (update: error)
 | |
