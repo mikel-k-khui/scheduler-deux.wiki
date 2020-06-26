@@ -57,6 +57,6 @@ context:
 - @Header(user)
 - @Subheader(dateDisplayed, resourceFilter, view)
 
-- [ ] Check to ensure co-location (closest to usage) to optimise performance and :arrow_down: technical debt
+- [x] Check to ensure co-location (closest to usage) to optimise performance and :arrow_down: technical debt
 
 Reference: [Official React](https://reactjs.org/docs/thinking-in-react.html), [Kent Dodds on state](https://kentcdodds.com/blog/state-colocation-will-make-your-react-app-faster) with [decision tree](https://kentcdodds.com/static/d2b50fdb8371e7ec209faacac5363111/9b1e2/where-to-put-state.png), [Medium article](https://medium.com/@konstantin.muenster/how-to-plan-and-organize-a-react-project-by-building-a-weather-app-95175b11bd01) by Konstantin Münster
