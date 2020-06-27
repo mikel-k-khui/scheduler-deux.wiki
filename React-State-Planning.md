@@ -3,13 +3,13 @@ Mapping React UI states:
 2. Layout static React components
 
 ```json
-App contextProvider(user)
+App contextProvider(user, dateDisplayed, resourceFilter, view)
 |_Header
 | |_Toolbar
 | |_LoginButton
 |   |_FirebaseLogin (update: user)
 |
-|_Subheader >> ContextProvider(dateDisplayed, resourceFilter, view)
+|_Subheader
 | |_SideBar
 | | |_Interviewers onChange(use: showSideBar)
 | |   |_CloseArrow (update: showSideBar)
@@ -30,7 +30,7 @@ App contextProvider(user)
 |   |_SubmitButton (update: slotAvailable, error)
 |   |_CancelButton (updatE: slotAvailable, use: user)
 |
-|_Optiona + userContext(user)
+|_Option + userContext(user)
 ```
 
 3. Summarize list of states
